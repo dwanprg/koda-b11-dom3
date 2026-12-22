@@ -9,5 +9,5 @@
 ## Hasil Tampilan Papan Catur
 
 <p align="center">
-  <img src="images/chessboard.png" alt="Chessboard" width="250">
+  <img src="images/chessboard.jpeg" alt="Chessboard" width="400">
 </p>

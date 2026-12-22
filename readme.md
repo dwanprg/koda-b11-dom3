@@ -8,6 +8,6 @@
 
 ## Hasil Tampilan Papan Catur
 
-<p align="">
-  <img src="" alt="" width="">
+<p align="center">
+  <img src="images/chessboard.png" alt="Chessboard" width="250">
 </p>
